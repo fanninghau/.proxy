@@ -10,7 +10,7 @@ public proxy node - gather and store @ [.proxy](https://github.com/mheidari98/.p
 | ✅ | 50 | 1h |https://raw.githubusercontent.com/Barabama/FreeNodes/master/nodes/nodefree.txt|
 | ✅ | 0 | 1h |https://raw.githubusercontent.com/a2470982985/getNode/main/v2ray.txt|
 | ✅ | 282 | 1h |https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.txt|
-| ✅ | 8 | 1h |https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub|
+| ✅ | 11 | 1h |https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub|
 | ✅ | 48 | 1h |https://raw.githubusercontent.com/snakem982/proxypool/main/source/v2ray-2.txt|
 | ✅ | 74 | 1h |https://raw.githubusercontent.com/ccpthisbigdog/freedomchina/refs/heads/main/subdom.txt|
 | ✅ | 4 | 1h |https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/v.txt|
@@ -41,8 +41,8 @@ public proxy node - gather and store @ [.proxy](https://github.com/mheidari98/.p
 | ✅ | 7 | 1h |https://gist.githubusercontent.com/shuaidaoya/9e5cf2749c0ce79932dd9229d9b4162b/raw/base64.txt|
 | ❌ | 0 | 1h |https://raw.githubusercontent.com/Danialsamadi/v2go/main/All_Configs_Sub.txt|
 | ✅ | 70 | 1h |https://cdn.jsdelivr.net/gh/Arianlavi/Rebeldev@main/RebelLink/all_subscriptions.txt|
-| ✅ | 8071 | 1h |https://cdn.jsdelivr.net/gh/ALIILAPRO/v2rayNG-Config@main/server.txt|
-| ✅ | 55 | 6h |https://cdn.jsdelivr.net/gh/snakem982/proxypool@main/source/v2ray-2.txt|
+| ✅ | 8122 | 1h |https://cdn.jsdelivr.net/gh/ALIILAPRO/v2rayNG-Config@main/server.txt|
+| ✅ | 48 | 6h |https://cdn.jsdelivr.net/gh/snakem982/proxypool@main/source/v2ray-2.txt|
 | ❌ | 0 | 1h |https://cdn.jsdelivr.net/gh/SamanGho/v2ray_collector@main/last_150.txt|
 | ✅ | 15 | 1h |https://cdn.jsdelivr.net/gh/penhandev/AutoAiVPN@main/AtuoAiVPN.txt|
 | ❌ | 0 | 1h |https://cdn.jsdelivr.net/gh/gongchandang49/TelegramV2rayCollector@main/sub/mix|
@@ -51,7 +51,7 @@ public proxy node - gather and store @ [.proxy](https://github.com/mheidari98/.p
 | ✅ | 150 | 1h |https://cdn.jsdelivr.net/gh/roosterkid/openproxylist@main/V2RAY_RAW.txt|
 | ❌ | 0 | 1h |https://cdn.jsdelivr.net/gh/kort0881/vpn-key-vless@main/vpn-files/1.txt|
 | ❌ | 0 | 6h |https://cdn.jsdelivr.net/gh/kismetpro/NodeSuber@main/out/All_Configs_Sub.txt|
-| ✅ | 7 | 1h |https://cdn.jsdelivr.net/gh/Pawdroid/Free-servers@main/sub|
+| ✅ | 5 | 1h |https://cdn.jsdelivr.net/gh/Pawdroid/Free-servers@main/sub|
 | ❌ | 0 | 1h |https://cdn.jsdelivr.net/gh/mfuu/v2ray@master/v2ray|
 | ❌ | 0 | 1h |https://raw.githubusercontent.com/free-nodes/v2rayfree/main/v202605312|
 | ✅ | 237 | 1h |https://github.cmliussss.net/https://raw.githubusercontent.com/qmqv/jd07/refs/heads/main/v207-1010.txt|
@@ -68,6 +68,6 @@ public proxy node - gather and store @ [.proxy](https://github.com/mheidari98/.p
 | ❌ | 0 | 1h |https://blue2sea.com/clash/8139b9e7db860ec5e402d86564cd0b3b|
 | ✅ | 2 | 1h |https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt|
 | ❌ | 0 | 1h |https://raw.githubusercontent.com/wzmwayne/yoyapai-node/main/newest.txt|
-| ✅ | 3892 | 1h |https://raw.githubusercontent.com/ishalumi/proxy-node-collector/main/output/nodes_base64.txt|
-| ✅ | 14 | 1h |https://www.xrayvip.com/free.txt|
+| ✅ | 3981 | 1h |https://raw.githubusercontent.com/ishalumi/proxy-node-collector/main/output/nodes_base64.txt|
+| ✅ | 17 | 1h |https://www.xrayvip.com/free.txt|
 | ✅ | 1 | 1h |https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/base64.txt|
